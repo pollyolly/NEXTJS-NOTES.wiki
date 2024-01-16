@@ -33,7 +33,7 @@ export default function Page() {
       <meta property="og:url" content="https://sample.com/nextjs-seo" />
       <meta
         property="og:image"
-        content="https://sample.com/thumbnail.png?tr=f-png"
+        content="https://sample.com/thumbnail.png"
       />
       <meta property="og:image:alt" content="Next.js SEO" />
       <meta property="og:image:type" content="image/png" />
